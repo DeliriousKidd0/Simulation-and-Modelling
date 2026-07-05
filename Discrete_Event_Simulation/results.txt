@@ -1,0 +1,12 @@
+===== SIMULATION RESULTS =====
+
+Run Time: 2026-06-02 16:03:53.196848
+
+Input:
+Customers: 1000
+
+Output:
+Total Time: 1274.7424
+Average Delay: 3.5011
+Average Queue Length: 2.7492
+Utilization: 0.8065

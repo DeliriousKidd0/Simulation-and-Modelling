@@ -1,0 +1,5 @@
+# Simulation Parameters
+arrival_rate = 0.8
+service_rate = 1.0
+n_customers = 1000
+random_seed = None
